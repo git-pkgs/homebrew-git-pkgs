@@ -1,30 +1,30 @@
 class Proxy < Formula
   desc "Caching proxy for package registries"
   homepage "https://github.com/git-pkgs/proxy"
-  version "0.11.0"
+  version "0.12.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_intel do
       url "https://github.com/git-pkgs/proxy/releases/download/v#{version}/proxy_#{version}_darwin_amd64.tar.gz"
-      sha256 "a42fb37ca86da84599cc6b7d71cb551e5243a7b300b447395bc7cea5f79c30b1"
+      sha256 "d58cb7ca814b9f7b65f88a581db256221204e24429a8e542f410ec619b60a01f"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/proxy/releases/download/v#{version}/proxy_#{version}_darwin_arm64.tar.gz"
-      sha256 "3e65d68cf629ba689f77a5924e77891263f861f7d394baf2dfadffad7ea9b822"
+      sha256 "288e934f4d4e8dfbe62e6668438eaa91c3cafff6af2f6f21b5da7c170070a32f"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/git-pkgs/proxy/releases/download/v#{version}/proxy_#{version}_linux_amd64.tar.gz"
-      sha256 "9adc2040196faa0d9d0f9bf6631b58ec577ad1d4cc04a2a6eb328018e519a8c2"
+      sha256 "239180841c2a5b8ecbf1e2967db3efaad80ec9107d35a89630e2db677377c1af"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/proxy/releases/download/v#{version}/proxy_#{version}_linux_arm64.tar.gz"
-      sha256 "978dcb7c90f6fe15a316a07a33347e8de735a6e0c55927bebe8eaa2455530464"
+      sha256 "bf883bf66d0496ff09487bea34cc9a6ea81b7199860d57c8b1c222e41722a8e3"
     end
   end
 
