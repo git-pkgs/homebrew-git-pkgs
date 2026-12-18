@@ -1,30 +1,30 @@
 class Pom < Formula
   desc "Resolve Maven effective POMs in pure Go, no JVM required"
   homepage "https://github.com/git-pkgs/pom"
-  version "0.1.9"
+  version "0.1.10"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/git-pkgs/pom/releases/download/v#{version}/pom_#{version}_darwin_amd64.tar.gz"
-      sha256 "c61e7782fc1b762fe291585c6c00e2ac66eeaa0fa9d7bf881fbba014485f0bfb"
+      sha256 "3825ae6902d539c810af4e921de43a150f2f9e15fd4206f4ce4f490dcd63d465"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/pom/releases/download/v#{version}/pom_#{version}_darwin_arm64.tar.gz"
-      sha256 "54f9c721fde2a2780939884bddf2ed3bf77468806e4c6f4a51aa69a92d1c3a82"
+      sha256 "cea4e5c1048e0d7298070cb340e6449f62a4cc7dbdde125bb2e477c28be69a46"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/git-pkgs/pom/releases/download/v#{version}/pom_#{version}_linux_amd64.tar.gz"
-      sha256 "228f84d73037426b6337e5d9f80c329095ddded7b195aac80df464fab314ba62"
+      sha256 "93663642ecd912f241ab22e5d4d7254b0c698aa94ca9589b863c8312e421cc19"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/pom/releases/download/v#{version}/pom_#{version}_linux_arm64.tar.gz"
-      sha256 "63031f9be6b315d974b733677302ea78c52b54e0bc280abe56338aff9f010588"
+      sha256 "cd55fee1570e1cfc89c6ea54924c949b4fe58d7f5d95b989f5ab8a8635aefb54"
     end
   end
 
