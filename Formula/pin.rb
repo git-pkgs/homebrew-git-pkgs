@@ -1,30 +1,30 @@
 class Pin < Formula
   desc "Browser asset vendoring without npm"
   homepage "https://github.com/git-pkgs/pin"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/git-pkgs/pin/releases/download/v#{version}/pin_#{version}_darwin_amd64.tar.gz"
-      sha256 "127e8b1fc7f9fefd5edcc851c1186d81836f29208f685c202fe602ba21064ba8"
+      sha256 "f730a63a7df3b3428b24160c05753de1f0b3b21d849001a548f2abe6af8bdc5a"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/pin/releases/download/v#{version}/pin_#{version}_darwin_arm64.tar.gz"
-      sha256 "76bde8d7f747835259cc9098f8120d0a9fd8b2fee0d9c5be1a4d35d8289f80f1"
+      sha256 "b237b94488f76e481da57291dd94e36fa981049331017269d3cdd32b90e6d0d8"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/git-pkgs/pin/releases/download/v#{version}/pin_#{version}_linux_amd64.tar.gz"
-      sha256 "1203db9eecdbb83bc5744a9769a032ec99585df72b1d3f486c1cde921bd516c0"
+      sha256 "8c949437d2b32f2f4ab4c2a99e57f96b247cf22d480d912d3079dd13f879e97d"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/pin/releases/download/v#{version}/pin_#{version}_linux_arm64.tar.gz"
-      sha256 "b01ad76ed5917db0bceb2895d686b4d54748760b8edf68db618ae7cb1ad90eb2"
+      sha256 "79a7bda9f20419203b207d7ef7cb3c5fa76846be5d1e37515514bd0f5407736c"
     end
   end
 
