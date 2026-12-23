@@ -1,30 +1,30 @@
 class Licenses < Formula
   desc "Scan repositories for license text using ScanCode's rule corpus"
   homepage "https://github.com/git-pkgs/licenses"
-  version "0.10.0"
+  version "0.11.0"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/git-pkgs/licenses/releases/download/v#{version}/licenses_#{version}_darwin_amd64.tar.gz"
-      sha256 "5a34e3ba4f85832e1471ee30c70410eb9fdc486398bd89d721a199b6f68585ea"
+      sha256 "7ff49a62aa5fde973f54237857212369c9840dff16a3c5e959840f0443849e10"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/licenses/releases/download/v#{version}/licenses_#{version}_darwin_arm64.tar.gz"
-      sha256 "522f1ee2a67e87442590fd49252ac3d8e1a478191e6b30d9dd7fdec6eefde283"
+      sha256 "bd76feeaaf9583429e63267c8502e0972b3f5838984936eab72d888bbbfc6f04"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/git-pkgs/licenses/releases/download/v#{version}/licenses_#{version}_linux_amd64.tar.gz"
-      sha256 "6242f1eadab049fb4e898868f41beab277e4a11e27b5d60194532ff39e546d9c"
+      sha256 "89fcd2ecc693a6d05e49edf1dd2ccef58858fc9a24349aa6de5fa457a8a9150d"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/licenses/releases/download/v#{version}/licenses_#{version}_linux_arm64.tar.gz"
-      sha256 "53bc71ab9b7085fb2d43e0e8ae619a17c971267e0d699773f91bd4a2be99bddb"
+      sha256 "ee57681deaf63f1a53941783167eb0339f4386810e6d16ea6ec03d03fe891a0c"
     end
   end
 
