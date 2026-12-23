@@ -1,30 +1,30 @@
 class Brief < Formula
   desc "Detect a project's toolchain, configuration, and conventions"
   homepage "https://github.com/git-pkgs/brief"
-  version "0.16.0"
+  version "0.17.0"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/git-pkgs/brief/releases/download/v#{version}/brief_#{version}_darwin_amd64.tar.gz"
-      sha256 "5a22d6e5f188c8b30d1f773de7ada5e422b012106c5399ad031522ed7601f079"
+      sha256 "fac9c3b348b6b8bcfbf056e2dae1cc1cc05c2ef21d3961063b7601b1295459dc"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/brief/releases/download/v#{version}/brief_#{version}_darwin_arm64.tar.gz"
-      sha256 "e000fad1adaec36574eea450babb39af5eab72743f14fbf2ae9a60f51e80de5a"
+      sha256 "a89816f21b407974f707604bf4292d51dc6413594e279d4271ca6ca28f6ae494"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/git-pkgs/brief/releases/download/v#{version}/brief_#{version}_linux_amd64.tar.gz"
-      sha256 "b524dcb54ce4d4057ba7ebef6159fc82c2e0444f7eabaf8a11ef9825dc402336"
+      sha256 "43ad3f79730042984f8f808992faad6d503c5f9cda85f51576a313c7c03d90f4"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/brief/releases/download/v#{version}/brief_#{version}_linux_arm64.tar.gz"
-      sha256 "62dfe018ced4040b17799bb6c8e4850db46ff383f67ad58f763c8ab91ee62958"
+      sha256 "6ab94d539e1e437550cf8ff534ac868c5b581f1ad56530541113ab708997a378"
     end
   end
 
