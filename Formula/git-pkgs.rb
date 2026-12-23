@@ -1,30 +1,30 @@
 class GitPkgs < Formula
   desc "Git-native package manager for monorepos"
   homepage "https://github.com/git-pkgs/git-pkgs"
-  version "0.22.0"
+  version "0.23.0"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/git-pkgs/git-pkgs/releases/download/v#{version}/git-pkgs_#{version}_darwin_amd64.tar.gz"
-      sha256 "694cce3dede7d7dfe737d1088e79c13ad8663f84238d0afb011a9395d3e8162a"
+      sha256 "c217a73632b4000d6618a549edbcc08d4f764111e1e7dd27d8d28b59d1c8fcfc"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/git-pkgs/releases/download/v#{version}/git-pkgs_#{version}_darwin_arm64.tar.gz"
-      sha256 "cec5b34d19d878a833a9a17724050f8e58ca8bce2b909d4d930f370d3ac946cf"
+      sha256 "bed4bdff313139d8def5a11e86f99f90476dcfc6b7722ad1aa6f20446bd4f14c"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/git-pkgs/git-pkgs/releases/download/v#{version}/git-pkgs_#{version}_linux_amd64.tar.gz"
-      sha256 "7f65d7e9b3ca1f07c249e79c4e1283fdea9c16b6b10022b4b546292e96dcb08e"
+      sha256 "dcf39798f24948b7d56650975a3b752820e8ec7c1c617d6b4d86f75f9813dcf4"
     end
 
     on_arm do
       url "https://github.com/git-pkgs/git-pkgs/releases/download/v#{version}/git-pkgs_#{version}_linux_arm64.tar.gz"
-      sha256 "e2becc54d52ac031cb109020d916797a08fff739914d993fd91004c241096e7a"
+      sha256 "7c26d54be6cc1a747a9ba00049a5738b032bcb87ed606952051f6b58a6bfd215"
     end
   end
 
